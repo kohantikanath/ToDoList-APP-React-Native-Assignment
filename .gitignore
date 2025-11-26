@@ -1,0 +1,93 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts# dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# local env files / secrets
+.env
+.env.*
+.env*.local
+
+# Native / builds
+android/
+android/app/build/
+ios/
+ios/Pods/
+ios/build/
+
+# Native keys / signing
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+
+# Metro
+.metro-health-check*
+/android/.gradle/
+/ios/Pods/
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# editors / IDEs
+.vscode/
+.idea/
+
+# tests / coverage
+coverage/
+
+# typescript
+*.tsbuildinfo
+
+# lockfile policy (keep one lockfile only)
+# If you use npm, keep package-lock.json and delete yarn.lock
+# If you use yarn, keep yarn.lock and delete package-lock.json
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
